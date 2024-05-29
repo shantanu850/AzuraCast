@@ -3,7 +3,7 @@
   "license": "AGPL-3.0",
   "type": "module",
   "scripts": {
-    "build": "vite build",
+    "build": "node init && vite build",
     "serve": "vite",
     "generate-icons": "node genicons.mjs",
     "generate-locales": "vue-gettext-extract",
